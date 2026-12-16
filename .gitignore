@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+private/
+*.tif
+regression_dataset.csv
+value_points.*
+osm_*.geojson
+.DS_Store

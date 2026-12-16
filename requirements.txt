@@ -1,0 +1,11 @@
+streamlit>=1.40
+streamlit-folium>=0.23
+folium>=0.17
+branca
+numpy
+pandas
+scipy
+scikit-learn>=1.5
+pyproj
+joblib
+matplotlib

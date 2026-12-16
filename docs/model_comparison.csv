@@ -1,0 +1,4 @@
+model,R2,RMSE_TL_m2,R2_log,median_abs_pct_error,within_15pct
+Random Forest,0.715,4283.9,0.827,20.31,39.67
+LightGBM,0.706,4349.7,0.814,22.74,37.0
+XGBoost,0.701,4382.9,0.817,21.96,34.33
